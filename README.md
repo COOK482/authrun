@@ -1,7 +1,7 @@
 # AuthRun: 2FA Script Execution System
 
 > [!WARNING]
-> **Deprecated for COOK482.** AuthRun was the server-side verifier for the blog deployment. The replacement uses GitHub-hosted Actions and GitHub Pages. During the migration, keep AuthRun available until the first GitHub Actions deployment succeeds.
+> **Deprecated for COOK482.** AuthRun was the server-side verifier for the blog deployment. The replacement uses GitHub-hosted Actions and GitHub Pages. The COOK482 deployment no longer uses AuthRun.
 
 
 This project provides a Flask-based web interface for securely running scripts with two-factor authentication (2FA) and displaying script execution status. It's designed to manage secure, authenticated access to any backend script, enforcing a cooldown period between executions and showing the latest status update.
